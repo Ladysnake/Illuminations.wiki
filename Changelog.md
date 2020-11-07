@@ -1,8 +1,12 @@
 # Illuminations - Changelog
 
-### Illuminations 1.2.4 - 20w45a and 1.16.4
+### Illuminations 1.2.5 - 1.16.4
+- Fixed an issue where the game would crash upon joining a world if the Illuminations servers didn't respond
+- Updated to Minecraft 1.16.4
+
+### Illuminations 1.2.4 - 20w45a
 - Removed bugballs, making the mod client-only again
-- Updated to snapshot 20w45a and 1.16.4
+- Updated to snapshot 20w45a
 
 ### Illuminations 1.2.3 - 1.16.3
 - Fixed an issue where server players using Illuminations would crash upon a player with an aura dying (again)
